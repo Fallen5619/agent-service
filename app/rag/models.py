@@ -8,7 +8,7 @@ from app.common.models import Base, CreateAtMixin
 
 
 class ParentChunk(Base, CreateAtMixin):
-    """父知识块"""
+    """父知"""
     __tablename__ = "parent_chunks"
 
     id: Mapped[UUID] = mapped_column(
